@@ -25,7 +25,7 @@
 
 ---
 
-> **Early release.** 0.1.0 is the first public build. It has been played on Linux and tested under Wine, but not yet on many real Windows PCs, and online play hasn't yet been tried between two real homes. [Tell me](#feedback) if something breaks.
+> **Early release.** This is 0.1.1, which fixes flicker, shops changing their items, and Navi's forced talks. It has been played on Linux and tested under Wine, but not yet on many real Windows PCs, and online play hasn't yet been tried between two real homes. [Tell me](#feedback) if something breaks.
 
 This repository holds the downloads and this guide. The source code is not public.
 
@@ -126,7 +126,7 @@ Something broken or odd? A screenshot and what you were doing is a big help: **h
 
 **Temple of Time** : quatre jeux Zelda dans une seule application. Ocarina of Time, Majora's Mask, The Wind Waker et Twilight Princess, à partir de vos propres copies : plus nets, mélangés ensemble, ou partagés entre amis.
 
-- **Première version publique (0.1.0).** Testée sur Linux et sous Wine, pas encore sur beaucoup de vrais PC Windows, et le jeu en ligne n'a pas encore été essayé entre deux vraies maisons.
+- **Version 0.1.1** (la première version publique était la 0.1.0). Testée sur Linux et sous Wine, pas encore sur beaucoup de vrais PC Windows, et le jeu en ligne n'a pas encore été essayé entre deux vraies maisons.
 - **Aucun jeu n'est inclus.** Il vous faut vos propres copies, versions américaines (voir le tableau plus haut).
 - **Windows :** [l'installateur](https://github.com/Wolklaw/templeoftime-releases/releases/latest/download/Temple-of-Time-Setup.exe) ou [la version portable](https://github.com/Wolklaw/templeoftime-releases/releases/latest/download/Temple-of-Time-windows-portable.zip). Les fichiers sont signés.
 - **Linux :** [l'archive](https://github.com/Wolklaw/templeoftime-releases/releases/latest/download/Temple-of-Time-linux-x86_64.tar.gz), puis `sh install.sh` dans le dossier extrait. gcc est facultatif, mais les jeux N64 vont beaucoup plus vite avec.
